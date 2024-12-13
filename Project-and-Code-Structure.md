@@ -10,11 +10,11 @@ secure-file-sharing/
 
 ├── storage.py                IPFS interactions (uploading and downloading files)
 
-├── tor.py                    Handles Tor configuration for anonymity
+├── anonymity.py              Handles Tor configuration for anonymity
 
-├── utils.py                  Utility functions (e.g., for generating keys or handling errors)
+├── crypto_keys.py            Utility for crypto keys
 
-├── config.py                 Configuration settings (e.g., for IPFS, Tor, encryption keys)
+├── settings.py               Configuration settings (e.g., for IPFS, Tor, encryption keys)
 
 ├── requirements.txt          List of Python dependencies
 
@@ -25,50 +25,6 @@ secure-file-sharing/
 ├── docs/
 
 └───── See docs down:         Documentation for the project
-
-
-Explanation of Docs:
-
-    app.py:
-        The entry point of the application.
-        Handles the encryption and upload of files, as well as the download and decryption of files.
-        Calls functions from other modules like encryption.py, storage.py, and tor.py.
-
-    encryption.py:
-        Contains functions for AES encryption and decryption of files.
-        Supports generating random encryption keys and encrypting data before uploading to IPFS.
-        Also handles RSA digital signatures to verify file integrity.
-
-    storage.py:
-        Manages interaction with IPFS.
-        Includes functions for uploading files to IPFS and retrieving them using their CID (Content Identifier).
-        Handles communication with the local IPFS node or public IPFS services.
-
-    tor.py:
-        Configures the application to route network traffic through the Tor network.
-        Ensures that file uploads and communications with IPFS happen anonymously.
-        Modifies socket connections to use Tor's SOCKS proxy.
-
-    utils.py:
-        Includes utility functions that are used throughout the project.
-        Examples: Key generation, error handling, file validation, etc.
-        Helps keep the core logic of other files cleaner and more modular.
-
-    config.py:
-        Stores configuration values for the application.
-        Includes settings for IPFS (e.g., local node address, gateway) and Tor (e.g., SOCKS proxy settings).
-        Also includes settings for encryption, such as the AES key size or RSA key size.
-
-    requirements.txt:
-        Contains a list of Python packages required to run the project.
-        Users can install all dependencies by running pip install -r requirements.txt.
-
-    README.md:
-        This file contains the basic documentation for the project, installation instructions, usage guides, and troubleshooting steps.
-
-    docs/ directory:
-        Contains detailed documentation about specific components of the project.
-        Each file focuses on a particular aspect of the project (installation, encryption, IPFS, Tor, troubleshooting, etc.).
 
 Detailed Documentation Files:
 
