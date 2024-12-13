@@ -7,7 +7,7 @@
 4. [[Installation and Setup](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/Installation-and-setup)]
 5. [[Usage](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/Usage)]
 6. [[Example Workflow](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/Example-Workflow)]
-7. [[File Encryption Guide](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/File-Encryption-Guide]
+7. [[File Encryption Guide](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/File-Encryption-Guide)]
 8. [[IPFS Integration](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/IPFS-Integration)]
 9. [[Using Tor for Anonymity](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/Using-Tor-for-Anonymity)]
 10. [[Home](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki)]
