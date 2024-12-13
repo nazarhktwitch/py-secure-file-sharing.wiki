@@ -1,7 +1,7 @@
 # Full Documentation for the "Secure File Sharing" Project
 
 ## Table of Contents:
-1. [[Introduction](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/_new#introduction)](#introduction)
+1. [[Introduction](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/Introduction)]
 2. [[Features of the Project](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/_new#features-of-the-project)](#features-of-the-project)
 3. [[Requirements](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/_new#requirements)](#requirements)
 4. [[Installation and Setup](https://github.com/nazarhktwitch/py-secure-file-sharing/wiki/_new#installation-and-setup)](#installation-and-setup)
