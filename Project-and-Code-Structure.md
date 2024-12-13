@@ -3,17 +3,29 @@ Project and Code Structure
 The project is organized into the following structure:
 
 secure-file-sharing/
+
 ├── app.py                    Main file to run the application
+
 ├── encryption.py             Functions for file encryption and decryption
+
 ├── storage.py                IPFS interactions (uploading and downloading files)
+
 ├── tor.py                    Handles Tor configuration for anonymity
+
 ├── utils.py                  Utility functions (e.g., for generating keys or handling errors)
+
 ├── config.py                 Configuration settings (e.g., for IPFS, Tor, encryption keys)
+
 ├── requirements.txt          List of Python dependencies
+
 ├── README.md                 README of the project
+
 ├── example.txt               Example file for encryption
+
 ├── docs/
+
 └───── See docs down:         Documentation for the project
+
 
 Explanation of Docs:
 
